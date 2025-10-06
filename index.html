@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>ShopToStore — Instagram Shop to Website</title>
+  <link rel="icon" type="image/png" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">ShopToSite</div>
+    <div class="toggler" id="nav-toggler">&#9776;</div> <!-- Hamburger icon -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#demos">Demos</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+<!-- Home -->
+<section id="home" class="home-section">
+  <div class="home-content">
+    <h1 class="heading">Turn Your Instagram Shop Into a Real Website</h1>
+    <p class="sub-content">Make your shop look <strong>professional, trusted, and ready to grow </strong>.  
+    Your products deserve more than just a feed .</p>
+    <button class="cta-btn" onclick="scrollToContact()">Get Your Demo Website</button>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about-section">
+  <h2>What We Do</h2>
+  <div class="about-cards">
+    <div class="card">
+      <h3>📱 Mobile-Friendly Websites</h3>
+      <p>Responsive sites so your customers can shop anytime, anywhere.</p>
+    </div>
+    <div class="card">
+      <h3>🖊️ Eye-Catching Taglines</h3>
+      <p>Words that stop scrolling thumbs and make buyers click.</p>
+    </div>
+    <div class="card">
+      <h3>📦 Boost Your Brand</h3>
+      <p>Layouts that build trust and make your products look premium.</p>
+    </div>
+    <div class="card">
+      <h3>🛠️ Easy Management</h3>
+      <p>Update products and track orders without tech skills.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Demos -->
+<section id="demos" class="demos-section">
+  <h2>Demo Templates</h2>
+  <div class="demo-cards">
+    <div class="card">
+      <a href="https://cakestorewebsite.netlify.app/" target="_blank">
+        <img src="assets/cake.jpeg" alt="Cake Shop Demo" />
+      </a>
+      <h3>🎂 Cake Shop</h3>
+      <p>Sweet and simple design with instant order button.</p>
+      <a href="https://cakestorewebsite.netlify.app/" target="_blank" class="cta-btn">View Demo</a>
+    </div>
+    <div class="card">
+      <a href="https://turfbooking-txii.onrender.com/" target="_blank">
+        <img src="assets/turf.png" alt="Turf Booking Demo" />
+      </a>
+      <h3>⚽ Turf Booking</h3>
+      <p>Interactive design for turf booking, promotions, and customer engagement.</p>
+      <a href="https://turfbooking-txii.onrender.com/" target="_blank" class="cta-btn">View Demo</a>
+    </div>
+    <div class="card">
+      <a href="https://travelmakerwebsite.netlify.app/" target="_blank">
+        <img src="assets/travel.jpeg" alt="Tourist Guide Demo" />
+      </a>
+      <h3>🌍 Tourist Guide</h3>
+      <p>Travel packages with maps and booking forms.</p>
+      <a href="https://travelmakerwebsite.netlify.app/" target="_blank" class="cta-btn">View Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- What You'll Get -->
+<section id="pricing" class="pricing-section">
+  <h2>What You’ll Get</h2>
+  <div class="pricing-cards">
+    <div class="card">
+      <h3>✨ Basic</h3>
+      <p>Clean shop website for showcasing products beautifully.</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Advanced</h3>
+      <p>Bookings, payments , and customer insights  — all in one site.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <h2>Get In Touch</h2>
+    <p class="contact-sub">We’d love to hear from you. Reach out through any of the options below.</p>
+    
+    <div class="contact-container">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p>📱 Instagram: 
+          <a href="https://www.instagram.com/morpix._?igsh=NTg1NjN2YjV2bDdh" target="_blank">
+            @Morpix
+          </a>
+        </p>
+        <p>📞 Phone: <a href="tel:+919500848503">+91 9500848503</a></p>
+        <p>✉️ Email: 
+          <a href="mailto:haripraveen0816@gmail.com">morpix.developers@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form" onsubmit="sendMail(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="cta-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> Praveen. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
